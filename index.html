@@ -1,0 +1,29 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090d29">
+  <title>Happy New Year, Yo! ♡</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <script src="tulip.js"></script>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div id="party" aria-hidden="true"></div>
+  <main id="stage" tabindex="-1"></main>
+  <div id="tools">
+    <a class="round" id="edit" href="Personalize.html" aria-label="Personalize greeting" title="Personalize greeting">
+      <svg viewBox="0 0 24 24"><path d="M5 15 16.5 3.5a2.83 2.83 0 0 1 4 4L9 19l-6 2zm9-9 4 4M5 15l4 4"/></svg>
+    </a>
+    <button class="round" id="sound" aria-label="Play music" title="Play music">
+      <svg viewBox="0 0 24 24"><path d="M8 17V5l12-2v12M8 9l12-2"/><ellipse cx="5" cy="17.5" rx="3" ry="2.5"/><ellipse cx="17" cy="15.5" rx="3" ry="2.5"/></svg>
+    </button>
+  </div>
+  <audio id="music" preload="metadata"></audio>
+  <div role="status" id="notice"></div>
+  <script type="application/json" id="settings">{}</script>
+  <script src="assets/memories.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
